@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter Program</title>
+    <style>
+        #count{
+            display: block;
+            text-align: center;
+            font-size: 10em;
+            font-family: Arial, Helvetica, sans-serif;
+            color: black;
+        }
+        #new{
+            text-align: center;
+        }
+        .btn{
+            padding: 10px 20px;
+            cursor: pointer;
+            background-color: rgb(116, 177, 197);
+            color: white;
+            border-radius: 5px;
+            transition: background-color 1s;
+        }
+        .btn:hover{
+            background-color: darkblue;
+        }
+    
+    </style>
+</head>
+<body>
+    <label id="count">0</label>
+    <div id="new">
+        <button id="b1" class="btn">Decrease</button>
+        <button id="b2" class="btn">Reset</button>
+        <button id="b3" class="btn">Increase</button>
+    </div>
+    <script>
+        const b1=document.getElementById("b1");
+        const b2=document.getElementById("b2");
+        const b3=document.getElementById("b3");
+        const countlabel=document.getElementById("count");
+        let count=0;
+
+        b1.onclick=function(){
+            count--;
+            countlabel.textContent=count;
+        }
+        b2.onclick=function(){
+            count=0;
+            countlabel.textContent=count;
+        }
+        b3.onclick=function(){
+            count++;
+            countlabel.textContent=count;
+        }
+
+    </script>
+</body>
+</html>
